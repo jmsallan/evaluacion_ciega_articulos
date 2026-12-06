@@ -5,7 +5,7 @@
 | ID | A001 |
 | Versión del protocolo | 1.0 |
 | Fecha de inicio | 2026-12-06 |
-| Fecha de cierre | AAAA-MM-DD (etiqueta `cierre-A001`) |
+| Fecha de cierre | 2026-12-06 (etiqueta `cierre-A001`) |
 | Evaluadores | Claude (Opus 5.5), pendiente de revisión por el usuario |
 | Material evaluado | `articulo.pdf` (72 páginas: portada, 45 de cuerpo con figuras y Tabla 1, y 26 de apéndice) · suplementario: no · datos brutos: no · código: no |
 
@@ -391,7 +391,7 @@ El detalle (valores, explicaciones alternativas y efecto) está en `hallazgos.cs
 - [x] 10.5 Tabla de cobertura completa
 - [x] 10.6 Síntesis redactada
 - [x] 10.7 Lenguaje revisado (`CLAUDE.md`)
-- [ ] 10.8 Entregada para revisión
+- [x] 10.8 Entregada para revisión
 
 ---
 
