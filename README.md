@@ -16,9 +16,11 @@ Algunos de los artículos evaluados pueden haber sido retractados. La evaluació
 pip install -r requirements.txt
 python -I herramientas/extraer_texto.py articulos/A001
 Rscript herramientas/R/barrido_statcheck.R articulos/A001
+Rscript herramientas/R/grim_grimmer.R articulos/A001      # lee datos/descriptivos_enteros.csv
+Rscript herramientas/R/tabla_cobertura.R articulos/A001   # escribe la cobertura en evaluacion.md
 ```
 
-Requiere Python ≥ 3.9 y R ≥ 4.1 con el paquete `statcheck`.
+Requiere Python ≥ 3.9 y R ≥ 4.1 con el paquete `statcheck`. `grim_grimmer.R` y `tabla_cobertura.R` solo usan R base.
 
 ## Licencia
 

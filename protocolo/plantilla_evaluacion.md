@@ -130,6 +130,10 @@ Ninguna.
 
 ### Cobertura
 
+<!-- Se genera con: Rscript herramientas/R/tabla_cobertura.R articulos/<ID>
+     (sustituye lo que hay entre las marcas; no editar a mano). -->
+
+<!-- cobertura:inicio -->
 | Bloque | Comprobaciones | Coincide | Discrepa | No evaluable |
 |---|---|---|---|---|
 | 2 · N | | | | |
@@ -141,8 +145,7 @@ Ninguna.
 | 8 · F | | | | |
 | 9 · S | | | | |
 | **Total** | | | | |
-
-<!-- Generar a partir de comprobaciones.csv, no a mano. -->
+<!-- cobertura:fin -->
 
 ### Lista de cierre
 
