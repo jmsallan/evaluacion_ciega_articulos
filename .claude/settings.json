@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Read(./desenmascarado/**)",
+      "Edit(./articulos/*/articulo.pdf)",
+      "Edit(./articulos/*/suplementario/**)"
+    ]
+  }
+}

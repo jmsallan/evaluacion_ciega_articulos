@@ -1,0 +1,24 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de Claude Code (la compartida es .claude/settings.json)
+.claude/settings.local.json
+
+# PDFs sin licencia de redistribución: guárdalos con este sufijo para no subirlos
+*.privado.pdf
+
+# El estado editorial no se sube hasta el desenmascarado (ver CLAUDE.md)
+desenmascarado/
