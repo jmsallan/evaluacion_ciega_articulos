@@ -54,12 +54,14 @@ Algunos artículos pueden haber sido retractados. **La evaluación se hace sin c
 
 - Los artículos se identifican con un **ID opaco** (`A001`, `A002`…). Los nombres de carpetas y los mensajes de commit no incluyen título, DOI, autores ni revista; esos datos van en `metadatos.yml`.
 - `metadatos.yml` nunca contiene campos sobre retractación, correcciones o avisos editoriales.
+- **Material no publicable:** `articulo.pdf` (y cualquier PDF bajo `articulos/`), el contenido de `suplementario/` y de `texto/`, y `datos/borrador_tablas/` están en `.gitignore` y existen solo en local. Nunca los añadas con `git add -f` ni copies fragmentos extensos del artículo a archivos versionados (`evaluacion.md`, CSV, scripts): cita solo los valores y frases breves necesarios para documentar cada comprobación. Las salidas gráficas de `analisis/` se guardan en PNG o SVG (un PDF quedaría ignorado).
+- `metadatos.yml` incluye `sha256` del `articulo.pdf` evaluado, para que terceros verifiquen que obtienen la misma versión.
 
 ---
 
 ## Flujo de trabajo por artículo
 
-1. **Preparación (usuario):** coloca `articulo.pdf`, el material suplementario y `metadatos.yml`.
+1. **Preparación (usuario):** coloca `articulo.pdf`, el material suplementario y `metadatos.yml` (con el `sha256` del PDF: `shasum -a 256 articulos/<ID>/articulo.pdf`). El PDF y el suplementario no se suben al repositorio.
 2. **Extracción:** ejecuta `herramientas/extraer_texto.py` → `texto/articulo.md` e imágenes de página. Transcribe las tablas a `datos/*.csv`. **Comprueba cada valor transcrito contra la imagen de la página**; la extracción automática de tablas falla a menudo (columnas desplazadas, signos menos perdidos, decimales).
 3. **Evaluación:** recorre `protocolo/protocolo.md` bloque a bloque y en orden.
 4. **Recálculo:** todo hallazgo numérico debe tener un script en `analisis/` que lea de `datos/` y reproduzca el cálculo desde la raíz del repositorio.

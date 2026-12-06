@@ -26,6 +26,11 @@ Requiere Python ≥ 3.9 y R ≥ 4.1 con el paquete `statcheck`. `grim_grimmer.R`
 
 - Código: MIT.
 - Evaluaciones, protocolo y documentación: CC BY 4.0.
-- Los artículos (`articulo.pdf`) y su material suplementario conservan su licencia original, indicada en `metadatos.yml`. Solo se incluyen artículos cuya licencia permite redistribuirlos.
+- Los artículos y su material suplementario conservan su licencia original y **no se distribuyen en este repositorio**, sea cual sea esa licencia. Tampoco se suben el texto extraído ni las imágenes de página (`texto/`), que son reproducciones del artículo. Sí se publican los valores concretos transcritos de tablas y figuras (`datos/*.csv`), necesarios para reproducir los recálculos.
+- Para reproducir una evaluación, obtén el artículo de su editor a partir de la referencia de `metadatos.yml`, guárdalo como `articulos/<ID>/articulo.pdf` y comprueba que es la misma versión con la suma SHA-256 que figura allí:
+
+  ```bash
+  shasum -a 256 articulos/A001/articulo.pdf
+  ```
 
 Ver [`LICENSE`](LICENSE).

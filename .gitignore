@@ -17,8 +17,19 @@ Thumbs.db
 # Configuración local de Claude Code (la compartida es .claude/settings.json)
 .claude/settings.local.json
 
-# PDFs sin licencia de redistribución: guárdalos con este sufijo para no subirlos
-*.privado.pdf
+# Material con derechos de los editores: se trabaja en local y NUNCA se sube.
+# Se aplica a todos los artículos, sea cual sea su licencia (ver README, «Licencia»).
+#   - el PDF original y cualquier otro PDF dentro de articulos/
+#   - el material suplementario
+#   - el texto extraído y las imágenes de página (reproducciones del artículo)
+#   - el borrador automático de tablas (volcado literal del PDF)
+# Sí se suben los valores transcritos y verificados en datos/*.csv.
+articulos/**/*.pdf
+articulos/*/suplementario/*
+!articulos/*/suplementario/.gitkeep
+articulos/*/texto/*
+!articulos/*/texto/.gitkeep
+articulos/*/datos/borrador_tablas/
 
 # El estado editorial no se sube hasta el desenmascarado (ver CLAUDE.md)
 desenmascarado/
