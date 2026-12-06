@@ -1,0 +1,13 @@
+columna,periodo,coef,ee,observaciones,r2,medida,ventana_lider,muestra,efectos_fijos
+1,-2,-0.001,0.0007,292968,0.0004,TF-IDF,[-inf;-1],Chinese,par+anio
+1,4,0.0104,0.0021,292968,0.0004,TF-IDF,[-inf;-1],Chinese,par+anio
+2,-2,-0.0009,0.0005,292968,0.0003,Doc2Vec People's Daily,[-inf;-1],Chinese,par+anio
+2,4,0.0068,0.0015,292968,0.0003,Doc2Vec People's Daily,[-inf;-1],Chinese,par+anio
+3,-2,-0.0013,0.0005,292968,0.0003,Doc2Vec Wikipedia,[-inf;-1],Chinese,par+anio
+3,4,0.0057,0.0015,292968,0.0003,Doc2Vec Wikipedia,[-inf;-1],Chinese,par+anio
+4,-2,-0.0014,0.0007,278381,0.0006,TF-IDF,[-3;-1],Chinese,par+anio
+4,4,0.0146,0.0021,278381,0.0006,TF-IDF,[-3;-1],Chinese,par+anio
+5,-2,-0.0009,0.0007,292968,0.0004,TF-IDF,[-inf;-1],Chinese+English,par+anio
+5,4,0.0103,0.0021,292968,0.0004,TF-IDF,[-inf;-1],Chinese+English,par+anio
+6,-2,-0.0084,0.0023,292968,0.0025,TF-IDF,[-inf;-1],Chinese,profesor+lider+anio
+6,4,0.0491,0.0116,292968,0.0025,TF-IDF,[-inf;-1],Chinese,profesor+lider+anio

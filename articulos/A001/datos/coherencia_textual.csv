@@ -1,0 +1,21 @@
+codigo,elemento,ubicacion_1,valor_1,ubicacion_2,valor_2,hallazgo
+C-02,ventana de publicaciones del líder (col. 4),"p.16, sec. 4.1 («past 5 years»)",5 años,"p.45, Tabla 1, col. 4 y nota («[−3, −1]»; «past 3 years»)",3 años,A001-H12
+C-02,año t en la cartera del líder,"p.13, sec. 3.1.2 («up until (and including) year t»)",incluye t,"p.45, Tabla 1, fila «Window of leader's publication» ([−∞, −1])",excluye t,A001-H24
+C-05,número de disciplinas,"p.7, nota 6 y p.A.2-A.3, Apéndice A",11,"p.A.18, Figura A.7 (pie y eje)",10,A001-H13
+C-05,número de disciplinas,"p.7, nota 6 y p.A.2-A.3, Apéndice A",11,"p.41, Figura 6 (puntos)",9,A001-H13
+C-05,series de la Figura 4A,"p.38, Figura 4, panel A (leyenda)",3 series: propias; misma disciplina otras escuelas; estrellas,"p.38-39, título del panel A y pie de la Figura 4","4 series: propias; otras escuelas mejor clasificadas; peor clasificadas; estrellas",A001-H14
+C-05,marcador de «otras universidades» en la Figura 4A,"p.38, Figura 4, panel A (leyenda)",triángulo naranja,"p.17, sec. 4.2 («orange square dots»)",cuadrado naranja,A001-H14
+C-05,marcador de investigadores estrella en la Figura 4A,"p.38, Figura 4, panel A (leyenda)",cuadrado verde,"p.18, sec. 4.2 («green diamond dots»)",rombo verde,A001-H14
+C-05,serie de referencia (baseline) en la Figura 4A,"p.38, Figura 4, panel A (leyenda)",negro,"p.39, pie de la Figura 4 («grey dots/lines show our baseline»)",gris,A001-H14
+C-05,grupos por clasificación del departamento,"p.18, sec. 4.2 y p.38, Figura 4B",top 10 %; 10-40 %; 40-70 %,"p.19, sec. 4.2 («ranked below the 50th percentile»)",corte en el percentil 50,A001-H15
+C-05,criterio de clasificación de los departamentos,"p.18, sec. 4.2 («research output relative to other departments»)",producción científica,"p.18, sec. 4.2 («rankings by China's Ministry of Education»)",clasificación del Ministerio,A001-H15
+C-05,umbral de productividad del líder,"p.19 y p.26 («median»)",mediana,"p.4, p.26, p.29 («average») y p.39 («above mean productivity»)",media,A001-H16
+C-05,periodo para medir la productividad del líder,"p.19 y p.26 («prior to ... leadership appointment»)",toda la producción previa,"p.39, pie de la Figura 4 («in the 3 years before»)",3 años previos,A001-H16
+C-05,grupo de referencia de la mediana,"p.26 («same discipline in similarly-ranked universities»)",disciplina × rango de universidad,"p.39, pie de la Figura 4 («for each discipline»)",disciplina,A001-H16
+C-06,ubicación de la Figura 9,"p.26, nota 17 y p.27 («Appendix Figure 9»)",apéndice,"p.44 (Figura 9 en el cuerpo de figuras)",cuerpo principal,A001-H17
+C-06,variable de la Figura A.8,"p.A.19, pie («three measures of citation counts»)",citas,"p.A.19, eje vertical («Research Similarity with Leader»)",similitud,A001-H17
+C-06,variable y efectos fijos de la Figura 9,"p.44, pie («faculty-leader similarity score»; «faculty-leader pair fixed effects»)",similitud; efectos fijos de par,"p.44, eje vertical («Number of Citations»); p.26 (efectos fijos de profesor)",citas; efectos fijos de profesor,A001-H17
+C-03,efecto acumulado de los cambios de líder,"p.29, conclusión («become less productive»)",productividad,"p.27 y p.44, Figura 9 (variable: citas); p.15 y Figura A.2 (sin cambio de productividad)",citas,A001-H18
+C-03,productividad de los secretarios del partido analizados,"p.40, pie de la Figura 5 (productividad por encima de la mediana de los directores)",por encima de la mediana,"p.21 (coherente con que líderes con menos méritos académicos influyen más)",menos méritos académicos,A001-H08
+M-03,criterio de número mínimo de artículos,"p.9, sec. 2.2 («more than 5 papers»)",>5,"p.A.5, Apéndice B («5 or more papers»)",>=5,A001-H20
+F-01,ventana del estudio de eventos frente a periodo t = −4,"p.14, ecuación 3 (l = −3, …, 4; se omite l = −1)",sin t = −4,"p.38, Figura 4A y 4B; p.40, Figura 5B; p.A.19, Figura A.8 (estimaciones con IC en t = −4)",con t = −4,A001-H19

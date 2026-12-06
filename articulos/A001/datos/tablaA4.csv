@@ -1,0 +1,49 @@
+panel,variable,columna,transicion,perdidas,periodo,coef,ee
+A,citas articulos max similitud,1,low to high,excluidas,-2,1.442,1.8
+A,citas articulos max similitud,1,low to high,excluidas,4,8.526,2.623
+A,citas articulos max similitud,2,low to low,excluidas,-2,2.66,1.87
+A,citas articulos max similitud,2,low to low,excluidas,4,-1.372,1.893
+A,citas articulos max similitud,3,high to low,excluidas,-2,-4.838,1.657
+A,citas articulos max similitud,3,high to low,excluidas,4,-9.952,2.797
+A,citas articulos max similitud,4,high to high,excluidas,-2,2.487,1.2
+A,citas articulos max similitud,4,high to high,excluidas,4,1.386,1.182
+A,citas articulos max similitud,5,low to high,cero,-2,0.978,0.463
+A,citas articulos max similitud,5,low to high,cero,4,2.18,0.673
+A,citas articulos max similitud,6,low to low,cero,-2,0.522,0.627
+A,citas articulos max similitud,6,low to low,cero,4,-1.651,0.659
+A,citas articulos max similitud,7,high to low,cero,-2,-1.918,0.689
+A,citas articulos max similitud,7,high to low,cero,4,-4.173,1.08
+A,citas articulos max similitud,8,high to high,cero,-2,0.929,0.544
+A,citas articulos max similitud,8,high to high,cero,4,0.912,0.414
+B,media de citas,1,low to high,excluidas,-2,1.189,1.429
+B,media de citas,1,low to high,excluidas,4,5.488,1.95
+B,media de citas,2,low to low,excluidas,-2,1.175,1.345
+B,media de citas,2,low to low,excluidas,4,-1.121,1.433
+B,media de citas,3,high to low,excluidas,-2,-3.319,1.523
+B,media de citas,3,high to low,excluidas,4,-10.754,2.481
+B,media de citas,4,high to high,excluidas,-2,1.175,0.928
+B,media de citas,4,high to high,excluidas,4,0.834,0.83
+B,media de citas,5,low to high,cero,-2,1.189,1.429
+B,media de citas,5,low to high,cero,4,5.488,1.95
+B,media de citas,6,low to low,cero,-2,1.175,1.345
+B,media de citas,6,low to low,cero,4,-1.121,1.433
+B,media de citas,7,high to low,cero,-2,-3.319,1.523
+B,media de citas,7,high to low,cero,4,-10.754,2.481
+B,media de citas,8,high to high,cero,-2,1.175,0.928
+B,media de citas,8,high to high,cero,4,0.834,0.83
+C,citas articulos min similitud,1,low to high,excluidas,-2,0.654,0.417
+C,citas articulos min similitud,1,low to high,excluidas,4,0.497,0.485
+C,citas articulos min similitud,2,low to low,excluidas,-2,-0.109,0.564
+C,citas articulos min similitud,2,low to low,excluidas,4,-1.493,0.538
+C,citas articulos min similitud,3,high to low,excluidas,-2,-1.083,0.641
+C,citas articulos min similitud,3,high to low,excluidas,4,-2.776,0.942
+C,citas articulos min similitud,4,high to high,excluidas,-2,0.978,0.455
+C,citas articulos min similitud,4,high to high,excluidas,4,0.787,0.34
+C,citas articulos min similitud,5,low to high,cero,-2,0.824,0.61
+C,citas articulos min similitud,5,low to high,cero,4,1.901,1.016
+C,citas articulos min similitud,6,low to low,cero,-2,0.147,0.834
+C,citas articulos min similitud,6,low to low,cero,4,-1.437,0.921
+C,citas articulos min similitud,7,high to low,cero,-2,-3.043,1.149
+C,citas articulos min similitud,7,high to low,cero,4,-6.674,1.593
+C,citas articulos min similitud,8,high to high,cero,-2,-0.093,0.721
+C,citas articulos min similitud,8,high to high,cero,4,0.404,0.635
